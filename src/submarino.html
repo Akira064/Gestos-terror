@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>Submarino · prototipo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="submarino.css">
+  <script type="importmap">
+    { "imports": { "three": "./lib/three.module.js", "three/addons/": "./lib/addons/" } }
+  </script>
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="under"></div>
+
+  <div id="hud" hidden>
+    <div id="msg"></div>
+    <div id="hint"></div>
+  </div>
+
+  <div id="joy" hidden><div id="joyKnob"></div></div>
+  <button id="btnRecenter" class="btn small" hidden>⟲</button>
+  <button id="btnRestart" class="btn small" hidden>REINICIAR</button>
+  <button id="btnMenu" class="btn small" hidden>MENÚ</button>
+
+  <div id="start" class="screen">
+    <h1>SALA 1<br><span>SUBMARINO</span></h1>
+    <p class="how">
+      Prototipo · sin gráficos definitivos<br><br>
+      Mira moviendo el móvil o arrastrando el dedo.<br>
+      Camina con el joystick.<br>
+      <b>Toca</b> un bote para tirarlo al suelo.<br>
+      <b>Arrastra</b> los corchos hasta su agujero.<br>
+      <b>Gira</b> el dedo en círculo para girar el corcho<br>
+      (o con dos dedos) y para la manivela.
+    </p>
+    <button id="btnGo" class="btn">EMPEZAR</button>
+    <button class="btn small test" onclick="location.href='index.html'">VOLVER</button>
+  </div>
+
+  <div id="end" class="screen" hidden>
+    <h1 id="endTitle">SIGUIENTE<br><span>NIVEL</span></h1>
+    <p id="endText" class="how"></p>
+    <button class="btn" onclick="location.reload()">OTRA VEZ</button>
+    <button class="btn small test" onclick="location.href='index.html'">MENÚ</button>
+  </div>
+
+  <script type="module" src="js/sub/main.js"></script>
+</body>
+</html>

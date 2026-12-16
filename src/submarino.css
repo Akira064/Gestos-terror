@@ -1,0 +1,10 @@
+#under { position: fixed; inset: 0; pointer-events: none; z-index: 1; opacity: 0;
+  background: radial-gradient(circle at 50% 45%, rgba(30,90,85,.35) 0%, rgba(5,30,32,.85) 100%); transition: opacity .25s; }
+#hud { z-index: 2; }
+#hint { bottom: 180px; }
+#btnRecenter { top: max(10px, env(safe-area-inset-top)); }
+#btnRestart, #btnMenu { position: fixed; right: max(12px, env(safe-area-inset-right)); z-index: 2; }
+#btnRestart { top: calc(max(10px, env(safe-area-inset-top)) + 40px); }
+#btnMenu { top: calc(max(10px, env(safe-area-inset-top)) + 80px); }
+#start .how b { color: #c9b98f; }
+#end { background: #000; z-index: 5; }
